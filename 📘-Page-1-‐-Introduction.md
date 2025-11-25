@@ -1,5 +1,3 @@
-# 📘 **PAGE 1 — Introduction**
-
 # **Module Arduino – Home Trainer (Capteurs sur le Vivant)**
 
 Ce projet s’inscrit dans le cadre du **Home Trainer connecté**, développé au sein du cours « Capteurs sur le vivant ».
